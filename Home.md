@@ -9,4 +9,4 @@ Für das Extrahieren der Texte aus den PDF-Dateien wird [pdfMiner](https://githu
 
 Perl ist noch nicht mit dabei, aber es ist geplant für die Textanalyse [Treex](https://metacpan.org/pod/Treex) zu verwenden.
 
-Arbeit mit Javascript nimmt einen größeren Anteil ein als erwartet. Mit [viewer.js](https://github.com/kogmbh/ViewerJS) war ich nicht so richtig zufrieden. Da habe ich es auseinandergenommen. Das hat sich also zu einem kleinen Projekt im Projekt entwickelt. Wenn es die Zeit erlaubt wird es aber sicher schön. Dabei gelernt habe ich schon mal, das man im Firefox mit [about:Memory](about:Memory) man schön den aktuellen Speicherverbrauch einsehen kann.
+Arbeit mit Javascript nimmt einen größeren Anteil ein als erwartet. Mit [viewer.js](https://github.com/kogmbh/ViewerJS) war ich nicht so richtig zufrieden. Da habe ich es auseinandergenommen. Das hat sich also zu einem kleinen Projekt im Projekt entwickelt. Wenn es die Zeit erlaubt wird es aber sicher schön. Dabei gelernt habe ich schon mal, das man im Firefox mit [about:Memory](about:memory) man schön den aktuellen Speicherverbrauch einsehen kann.
